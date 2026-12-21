@@ -17,7 +17,7 @@ sections:
       subtitle: ''
       text: |-
       
-        My research examines the economic impacts of evolving agricultural conservation policies across field, regional, and global scales. In my job market paper, I estimate the trade-offs between land retirement and working lands conservation, showing that the latter can achieve similar employment outcomes more cost-effectively. My second dissertation chapter investigates the international leakage effects of U.S. land retirement policies, while the third explores how crop prices influence climate change mitigation in the American Corn Belt using an integrated model.  Moving forward, I will further explore how environmental policies intersect with agricultural conservation, GHG emissions, trade, rural development, and food security across these scales in the context of climate change.
+        My research examines agricultural policy and trade at field, regional, and global scales. One line of work studies trade policy and market disruptions. It covers the effects of recent U.S. tariff actions on agricultural trade, the transmission of the Strait of Hormuz disruption through global fertilizer markets, attacks on Black Sea export infrastructure and the global wheat trade, and over-quota imports in the U.S. sugar market. A second line of work studies domestic farm policy, including the pass-through of commodity program and ad hoc payments into cash rents. My dissertation examined agricultural conservation policy. It estimated the trade-offs between land retirement and working lands conservation for rural employment, the international leakage effects of U.S. land retirement, and the role of crop prices in greenhouse gas abatement in the Corn Belt.
 
         
     design:
@@ -73,7 +73,8 @@ sections:
         <ul>
           
           <li>Title: Global Economic Effects of Trade Restrictions on Japanese Seafood following Nuclear Wastewater Discharge</li>
-          <li>Will Present at 2024 IATRC Annual Meeting (Clearwater, FL)</li>
+          <li>Presented at the 2024 IATRC Annual Meeting (Fort Lauderdale, FL)</li>
+          <li>Published as IATRC Commissioned Paper No. 37 (November 2025)</li>
           
         </ul>
 

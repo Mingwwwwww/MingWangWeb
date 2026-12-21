@@ -9,7 +9,7 @@ sections:
   content:
     button:
       text: Download CV
-      url:  https://www.dropbox.com/scl/fi/knkxogkvrqrfy3y4u3l23/resume.pdf?rlkey=sgac4x6wgkunl4yfgenf29uev&st=xgrf9t76&dl=0
+      url: /uploads/resume.pdf
     text: ""
     username: admin
   design:

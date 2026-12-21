@@ -52,7 +52,7 @@ profiles:
 - icon: academicons/google-scholar
   url: https://scholar.google.com/citations?user=sBVKEUQAAAAJ&hl=en&oi=ao
 
-role: Junior Research Economist
+role: Junior Research Economist and Research Assistant Professor
 skills:
 - items:
   - description: ""
@@ -94,6 +94,8 @@ title: Ming Wang
 
 ## About Me
 
-I am a Junior Research Economist with the Agricultural Risk Policy Center at North Dakota State University. 
-My research centers on agricultural conservation policy, trade, and climate change, with particular attention to how policy incentives and global market forces influence land use, rural employment, and greenhouse gas mitigation.
-Through my work, I aim to provide empirical insights that inform policy decisions, balancing rural economic development, international competitiveness, and environmental stewardship, and contributing to the development of sustainable agricultural systems.
+I am a Junior Research Economist and Research Assistant Professor with the Agricultural Risk Policy Center at North Dakota State University.
+My research covers agricultural policy, international trade, and environmental economics.
+Recent work examines how tariffs and trade disruptions affect U.S. agricultural markets, how supply shocks move through global fertilizer markets, and how farm program payments pass through to land rental rates.
+I also study agricultural conservation policy and its effects on land use, rural employment, and greenhouse gas emissions.
+I use econometric methods and global trade models to provide evidence for policy decisions.
