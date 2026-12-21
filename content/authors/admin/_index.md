@@ -42,7 +42,7 @@ organizations:
 profiles:
 - icon: at-symbol
   label: E-mail Me
-  url: mailto:ming.wang@nsdu.edu
+  url: mailto:ming.wang@ndsu.edu
 - icon: brands/x
   url: https://x.com/MingWan99197937
 - icon: brands/github
