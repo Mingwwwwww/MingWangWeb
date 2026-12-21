@@ -4,11 +4,11 @@ authors:
   - Colin A. Carter
   - Sandro Steinbach
   - admin
-date: "2026-01-02T00:00:00Z"
+date: "2026-05-11T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2026-01-02T00:00:00Z"
+publishDate: "2026-05-11T00:00:00Z"
 
 publication_types: ["article-journal"]
 
@@ -22,5 +22,5 @@ tags:
   - tariffs
   - trade
 
-external_link: ''
+external_link: https://giannini.ucop.edu/publications/are-update/issues/2026/29/4/the-costly-destruction-of-california-wine-exports/
 ---

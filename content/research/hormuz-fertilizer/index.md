@@ -6,11 +6,11 @@ authors:
   - Rwit Chakravorty
   - Jiyeon Kim
   - admin
-date: "2026-01-03T00:00:00Z"
+date: "2026-06-01T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2026-01-03T00:00:00Z"
+publishDate: "2026-06-01T00:00:00Z"
 
 publication_types: ["article-journal"]
 
@@ -24,5 +24,5 @@ tags:
   - food policy
   - trade
 
-external_link: ''
+external_link: https://www.sciencedirect.com/science/article/pii/S0306919226000837
 ---
